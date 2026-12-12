@@ -221,7 +221,6 @@ $("apropos-texte").innerHTML = SITE.apropos.map(p => `<p>${esc(p)}</p>`).join(""
 $("contact-intro").textContent = SITE.contactIntro;
 $("contacts").innerHTML = `
   <li><a href="mailto:${esc(SITE.email)}">${esc(SITE.email)}</a></li>
-  <li><a href="https://www.instagram.com/${esc(SITE.instagram)}">Instagram @${esc(SITE.instagram)}</a></li>
   ${SITE.telephone ? `<li><a href="tel:${esc(SITE.telephone.replace(/\s/g,""))}">${esc(SITE.telephone)}</a></li>` : ""}`;
 $("pied").textContent = SITE.pied;
 </script>
